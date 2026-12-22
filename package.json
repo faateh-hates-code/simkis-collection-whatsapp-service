@@ -1,0 +1,23 @@
+{
+    "name": "simkis-creation-whatsapp-service",
+    "version": "1.0.0",
+    "description": "Self-hosted WhatsApp automation micro-service for Simkis Collection using Baileys",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "start": "node index.js",
+        "dev": "node --watch index.js"
+    },
+    "dependencies": {
+        "@upstash/redis": "^1.41.0",
+        "@whiskeysockets/baileys": "7.0.0-rc14",
+        "cors": "^2.8.6",
+        "dotenv": "^16.6.1",
+        "express": "^4.22.3",
+        "qrcode": "^1.5.4",
+        "sharp": "^0.35.5"
+    },
+    "engines": {
+        "node": ">=20"
+    }
+}
